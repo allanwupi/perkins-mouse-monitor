@@ -1,13 +1,15 @@
 # Engineering Honours Projects Semester 1, 2027
 
 ## Shortlist
-1. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
-2. [Barry Cense, "Compact Low-Cost Laser Hair Removal System"](#compact-low-cost-laser-hair-removal-system-43)
-3. [David Gozzard, "Quantum Technologies for Astronomy"](#quantum-technologies-for-astronomy-84)
-4. [Andrew Guzzomi, "Innovative Agricultural Machinery R&D with CNH"](#innovative-agricultural-machinery-including-tractor-rd-with-cnh-31)
-5. [Chris Townsend, "Time Optimal Control of Power Electronic Systems"](#time-optimal-control-of-power-electronic-systems-72)
+1. [Girish Dwivedi, "Smart Camera-Based Monitoring of Laboratory Animal Activity"](#smart-camera-based-monitoring-of-laboratory-animal-activity-117)
+2. [Girish Dwivedi, "3D-Printed Flexible Strain Sensors for Breathing Pattern Monitoring"](#3d-printed-flexible-strain-sensors-for-breathing-pattern-monitoring-113)
+3. [Barry Cense, "Compact Low-Cost Laser Hair Removal System"](#compact-low-cost-laser-hair-removal-system-43)
+4. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
+5. [David Gozzard, "Quantum Technologies for Astronomy"](#quantum-technologies-for-astronomy-84)
 6. [Wenwu Pan, "Design and Development of a Telescope-Based Infrared Imaging System"](#design-and-development-of-a-telescope-based-infrared-imaging-system-236)
-7. [Adrian Keating, "Laser Writing: Altering Material Properties using Lasers for Optical & Electrical Sensing"](#Laser-writing-altering-material-properties-using-lasers-for-optical-and-electrical-sensing-16)
+7. [Andrew Guzzomi, "Innovative Agricultural Machinery R&D with CNH"](#innovative-agricultural-machinery-including-tractor-rd-with-cnh-31)
+8. [Chris Townsend, "Time Optimal Control of Power Electronic Systems"](#time-optimal-control-of-power-electronic-systems-72)
+9. [Adrian Keating, "Laser Writing: Altering Material Properties using Lasers for Optical & Electrical Sensing"](#Laser-writing-altering-material-properties-using-lasers-for-optical-and-electrical-sensing-16)
 
 ## Table of Contents
 
