@@ -1,15 +1,16 @@
-# Engineering Honours Projects Semester 1, 2027
+<img width="291" height="166" alt="image" src="https://github.com/user-attachments/assets/915dc90c-ebf2-44ee-af26-3c877daac43a" /><img width="291" height="106" alt="image" src="https://github.com/user-attachments/assets/0cc0fdcc-f837-4f3c-90c1-07b8bcda5850" /># Engineering Honours Projects Semester 1, 2027
 
 ## Shortlist
 1. [Girish Dwivedi, "Smart Camera-Based Monitoring of Laboratory Animal Activity"](#smart-camera-based-monitoring-of-laboratory-animal-activity-117)
 2. [Girish Dwivedi, "3D-Printed Flexible Strain Sensors for Breathing Pattern Monitoring"](#3d-printed-flexible-strain-sensors-for-breathing-pattern-monitoring-113)
 3. [Barry Cense, "Compact Low-Cost Laser Hair Removal System"](#compact-low-cost-laser-hair-removal-system-43)
-4. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
+4. [Charles Musca, "FutureLab UWA project: MRG filters for environmental sensing"](#futurelabuwa-project-mrg-filters-for-environmental-sensing-65)
 5. [David Gozzard, "Quantum Technologies for Astronomy"](#quantum-technologies-for-astronomy-84)
-6. [Wenwu Pan, "Design and Development of a Telescope-Based Infrared Imaging System"](#design-and-development-of-a-telescope-based-infrared-imaging-system-236)
-7. [Andrew Guzzomi, "Innovative Agricultural Machinery R&D with CNH"](#innovative-agricultural-machinery-including-tractor-rd-with-cnh-31)
-8. [Chris Townsend, "Time Optimal Control of Power Electronic Systems"](#time-optimal-control-of-power-electronic-systems-72)
-9. [Adrian Keating, "Laser Writing: Altering Material Properties using Lasers for Optical & Electrical Sensing"](#Laser-writing-altering-material-properties-using-lasers-for-optical-and-electrical-sensing-16)
+6. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
+7. [Wenwu Pan, "Design and Development of a Telescope-Based Infrared Imaging System"](#design-and-development-of-a-telescope-based-infrared-imaging-system-236)
+8. [Andrew Guzzomi, "Innovative Agricultural Machinery R&D with CNH"](#innovative-agricultural-machinery-including-tractor-rd-with-cnh-31)
+9. [Chris Townsend, "Time Optimal Control of Power Electronic Systems"](#time-optimal-control-of-power-electronic-systems-72)
+10. [Adrian Keating, "Laser Writing: Altering Material Properties using Lasers for Optical & Electrical Sensing"](#Laser-writing-altering-material-properties-using-lasers-for-optical-and-electrical-sensing-16)
 
 ## Table of Contents
 
@@ -766,6 +767,19 @@ Some exposure or units in electrical engineering preferred
 **Description**
 
 Understand the stability and robustness of MRG’s optical filters for use in environmental sensing Experimental investigation of MEMS-based optical filters. MRG fabricates optical MEMS devices that when integrated with infrared sensors results in a spectrometer on a chip. The usefulness of these devices will require stable operation. A number of characterisation techniques are available to assess the operation of these devices (eg electrical and optical response) and are to be used to assess these devices. Devices to be tested will be in various stages of integration within the product.
+
+
+## Infrared Spectroscopy on a Chip
+- Supervisor: Charles Musca
+- Suitable for: []
+
+**Prerequisites**
+Some exposure or units in electrical engineering preferred
+
+
+**Description**
+"The Microelectronics Research Group (MRG) is developing MEMS-based optical filter technology that enables infrared spectroscopy to be miniaturised and integrated directly onto an IR sensor—opening the door to low size, weight, and cost sensing systems. This technology has broad application potential, with current focus areas including smart agriculture and environmental monitoring. We are offering a range of project opportunities, including: - Modelling and analysis of IR spectra for real-world applications - Characterisation of prototype spectrometer systems - Experimental investigation of MEMS-based optical filters These projects provide hands-on experience in cutting-edge sensing technology with strong links to real-world deployment."
+
 
 ## Integrated Renewable Energy-Driven Building Automation System for Enhanced Energy Efficiency (227)
 - Supervisor: Victor Sreeram/Hesam Mohammadi
