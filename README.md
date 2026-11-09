@@ -9,7 +9,7 @@
 6. [David Gozzard, "Quantum Technologies for Astronomy"](#quantum-technologies-for-astronomy-84)
 7. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
 8. [Wenwu Pan, "Design and Development of a Telescope-Based Infrared Imaging System"](#design-and-development-of-a-telescope-based-infrared-imaging-system-236)
-9. [Andrew Guzzomi, "Innovative Agricultural Machinery R&D with CNH"](#innovative-agricultural-machinery-including-tractor-rd-with-cnh-31)
+9. [Hesam Mohammadi/Victor Sreeram, "Live Health Tracking of Power Transformers for Maximization of Grid Performance and Failure Prevention"](#live-health-tracking-of-power-transformers-for-maximization-of-grid-performance-and-failure-prevention-121)
 10. [Chris Townsend, "Time Optimal Control of Power Electronic Systems"](#time-optimal-control-of-power-electronic-systems-72)
 
 ## Table of Contents
