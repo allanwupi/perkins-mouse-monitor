@@ -1,5 +1,14 @@
 # Engineering Honours Projects Semester 1, 2027
 
+## Shortlist
+1. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
+2. [Barry Cense, "Compact Low-Cost Laser Hair Removal System"](#compact-low-cost-laser-hair-removal-system-43)
+3. [David Gozzard, "Quantum Technologies for Astronomy"](#quantum-technologies-for-astronomy-84)
+4. [Andrew Guzzomi, "Innovative Agricultural Machinery R&D with CNH"](#innovative-agricultural-machinery-including-tractor-rd-with-cnh-31)
+5. [Chris Townsend, "Time Optimal Control of Power Electronic Systems"](#time-optimal-control-of-power-electronic-systems-72)
+6. [Wenwu Pan, "Design and Development of a Telescope-Based Infrared Imaging System"](#design-and-development-of-a-telescope-based-infrared-imaging-system-236)
+7. [Adrian Keating, "Laser Writing: Altering Material Properties using Lasers for Optical & Electrical Sensing"](#Laser-writing-altering-material-properties-using-lasers-for-optical-and-electrical-sensing-16)
+
 ## Table of Contents
 
 - [Semiconductor Nanosensors (233)](#semiconductor-nanosensors-233)
@@ -53,7 +62,7 @@
 - [FutureLab@UWA project: MRG filters for environmental sensing (65)](#futurelabuwa-project-mrg-filters-for-environmental-sensing-65)
 - [Integrated Renewable Energy-Driven Building Automation System for Enhanced Energy Efficiency (227)](#integrated-renewable-energy-driven-building-automation-system-for-enhanced-energy-efficiency-227)
 - [Data-Driven Model-Free Control of Power Electronic Converters (245)](#data-driven-model-free-control-of-power-electronic-converters-245)
-- [Laser writing - altering material properties using lasers for opical & electrical sensing (16)](#laser-writing-altering-material-properties-using-lasers-for-opical-electrical-sensing-16)
+- [Laser writing - altering material properties using lasers for optical & electrical sensing (16)](#Laser-writing-altering-material-properties-using-lasers-for-optical-and-electrical-sensing-16)
 - [New methods for analysing human skin (196)](#new-methods-for-analysing-human-skin-196)
 - [AI-Driven Home Energy Management via Single-Meter Tracking (120)](#ai-driven-home-energy-management-via-single-meter-tracking-120)
 - [Investigation of mechanical properties of thin films via nanoindentation (177)](#investigation-of-mechanical-properties-of-thin-films-via-nanoindentation-177)
@@ -782,7 +791,7 @@ Electrical Engineering
 
 This project develops model-independent, data-driven control methods for power electronic converters that require no accurately commissioned circuit parameters. By identifying each converter's input–output behavior online, the controllers preserve tight regulation, fast dynamics, and robustness even as physical parameters such as inductance and capacitance drift with temperature, saturation, and aging. The framework is demonstrated across multiple converter topologies and control objectives, showing that a single data-driven approach can replace topology-specific, model-based designs.
 
-## Laser writing - altering material properties using lasers for opical & electrical sensing (16)
+## Laser writing altering material properties using lasers for optical and electrical sensing (16)
 - Supervisor: Adrian Keating
 - Suitable for: [A&RE, BiomedE, EEE, MechE]
 
