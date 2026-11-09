@@ -1,4 +1,4 @@
-<img width="291" height="166" alt="image" src="https://github.com/user-attachments/assets/915dc90c-ebf2-44ee-af26-3c877daac43a" /><img width="291" height="106" alt="image" src="https://github.com/user-attachments/assets/0cc0fdcc-f837-4f3c-90c1-07b8bcda5850" /># Engineering Honours Projects Semester 1, 2027
+# EE Engineering Honours Projects: Semester 1, 2027
 
 ## Shortlist
 1. [Girish Dwivedi, "Smart Camera-Based Monitoring of Laboratory Animal Activity"](#smart-camera-based-monitoring-of-laboratory-animal-activity-117)
