@@ -1,15 +1,15 @@
 # EE Engineering Honours Projects: Semester 1, 2027
 
 ## Shortlist
-1. [Girish Dwivedi, "Smart Camera-Based Monitoring of Laboratory Animal Activity"](#choice-1-smart-camera-based-monitoring-of-laboratory-animal-activity-117)
-2. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#choice-2-soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
-3. [Hesam Mohammadi/Victor Sreeram, "Live Health Tracking of Power Transformers for Maximization of Grid Performance and Failure Prevention"](#choice-3-live-health-tracking-of-power-transformers-for-maximization-of-grid-performance-and-failure-prevention-121)
-4. [Girish Dwivedi, "Flexible 3D-Printed Optical Sensor for Pulse and Blood Oxygen Monitoring"](#choice-4-flexible-3d-printed-optical-sensor-for-pulse-and-blood-oxygen-monitoring-116)
-5. [Barry Cense, "Compact Low-Cost Laser Hair Removal System"](#choice-5-compact-low-cost-laser-hair-removal-system-43)
-6. [David Gozzard, "Quantum Technologies for Astronomy"](#choice-6-quantum-technologies-for-astronomy-84)
-7. [Charles Musca, "FutureLab UWA project: MRG filters for environmental sensing"](#choice-7-futurelabuwa-project-mrg-filters-for-environmental-sensing-65)
+1. [Girish Dwivedi, "Smart Camera-Based Monitoring of Laboratory Animal Activity"](#1-smart-camera-based-monitoring-of-laboratory-animal-activity-117)
+2. [Adrian Keating, "Soil Sensing Over Long Distances Using Time Domain Reflectometry"](#2-soil-sensing-over-long-distances-using-time-domain-reflectometry-17)
+3. [Hesam Mohammadi/Victor Sreeram, "Live Health Tracking of Power Transformers for Maximization of Grid Performance and Failure Prevention"](#3-live-health-tracking-of-power-transformers-for-maximization-of-grid-performance-and-failure-prevention-121)
+4. [Barry Cense, "Compact Low-Cost Laser Hair Removal System"](#4-compact-low-cost-laser-hair-removal-system-43)
+5. [Girish Dwivedi, "Flexible 3D-Printed Optical Sensor for Pulse and Blood Oxygen Monitoring"](#5-flexible-3d-printed-optical-sensor-for-pulse-and-blood-oxygen-monitoring-116)
+6. [David Gozzard, "Quantum Technologies for Astronomy"](#6-quantum-technologies-for-astronomy-84)
+7. [Charles Musca, "FutureLab UWA project: MRG filters for environmental sensing"](#7-futurelabuwa-project-mrg-filters-for-environmental-sensing-65)
 
-### [CHOICE #1] Smart Camera-Based Monitoring of Laboratory Animal Activity (117)
+### 1. Smart Camera-Based Monitoring of Laboratory Animal Activity (117)
 - Supervisor: Girish Dwivedi
 - Suitable for: [A&RE, BiomedE, EEE]
 
@@ -21,7 +21,7 @@ This project suits mechatronics, electrical/electronic or biomedical engineering
 `
 Animal studies are an important step in testing new drugs, materials and medical devices before human studies. Monitoring animals in their cages helps researchers understand their responses to treatments and identify changes in health or behaviour. This project aims to make monitoring easier and more consistent while reducing handling and disturbance. The student will help build and test a camera-based tracking system, assemble cameras and electronics, develop software to track movement, and evaluate performance under different conditions.
 
-### [CHOICE #2] Soil sensing over long distances using time domain reflectometry (17)
+### 2. Soil sensing over long distances using time domain reflectometry (17)
 - Supervisor: Adrian Keating
 - Suitable for: [A&RE, EEE, MechE]
 
@@ -33,7 +33,7 @@ python, understanding of time and frequency domain signals
 
 The goal of this project is to evaluate soil sensors and calibrate them using a newly developed  time domain reflectometry (TDR) system.  The system uses a vector network analyser which is programemd via python.  The goal is to  extract data over long distances (potentially 500m with many sensors) and over time (many weeks) to determine if this approach cna yield reliable data.  After initil calibration and testing, opportunities to work on field testing is available
 
-### [CHOICE #3] Live Health Tracking of Power Transformers for Maximization of Grid Performance and Failure Prevention (121)
+### 3. Live Health Tracking of Power Transformers for Maximization of Grid Performance and Failure Prevention (121)
 - Supervisor: Hesam Mohammadi/Victor Sreeram
 - Suitable for: [EEE]
 
@@ -45,19 +45,7 @@ ELEC3016
 
 This project develops an intelligent virtual replica of a power transformer that acts like a real-time health tracker, continuously monitoring its condition much like a smartwatch tracks a person's vital signs. By evaluating live health data and surrounding temperatures, the digital twin calculates a real-time health score, allowing an automated computer program to safely unlock extra power delivery during high-demand surges without overworking the machine. This replaces outdated, rigid manufacturer guidelines with custom, health-driven limits, enabling utility companies to maximize their existing equipment, precisely predict when maintenance is needed, and prevent power interruptions.
 
-### [CHOICE #4] Flexible 3D-Printed Optical Sensor for Pulse and Blood Oxygen Monitoring (116)
-- Supervisor: Girish Dwivedi
-- Suitable for: [A&RE, BiomedE, EEE]
-
-**Prerequisites**
-
-Students should have basic circuit knowledge, some programming experience with Arduino, Python or MATLAB, and an interest in practical electronics and prototype testing. Familiarity with signal processing would be helpful, but previous experience with optical sensing or printed electronics is not required.
-
-**Description**
-
-Monitoring blood oxygen during sleep can help identify breathing problems associated with sleep disorders. This project will develop a flexible reflectance pulse oximetry sensor, using red and infrared light sources and a photodetector to measure light reflected from the skin. We are seeking one thesis student to combine these optical components with printed conductive tracks to create a thin, flexible sensing patch.  Using the NOVA and V-One electronics printers, the student will build and test the patch, record pulse signals and explore blood oxygen estimation. They will also investigate how bending and movement affect signal quality.
-
-### [CHOICE 5] Compact low-cost laser hair removal system (43)
+### 4. Compact low-cost laser hair removal system (43)
 - Supervisor: Barry Cense
 - Suitable for: [A&RE, BiomedE, EEE, MechE, SoftE]
 
@@ -69,7 +57,19 @@ No prerequisites listed.
 
 This project aims to develop a low-cost, handheld laser hair removal system capable of automatically identifying and targeting individual hairs on human legs (based on expired US Patent 7,108,690 B1). The system will combine optical imaging, image processing, and laser beam steering to selectively target hair follicles while minimising exposure of the surrounding skin. A camera captures images of the skin. Image-processing algorithms will identify individual hairs and estimate their follicle locations. A repurposed barcode scanner will then direct a focused near infra red laser diode beam towards the selected targets. Wheels integrated into the handheld device will measure its movement across the skin, enabling continuous tracking and compensation for changes in position. The student team will design, build, and evaluate a functional prototype. A custom PCB will incorporate the laser driver, galvanometer driver, and a microcontroller such as the ESP32, coordinating image acquisition, target recognition, beam positioning, and motion tracking. The project offers opportunities to collaborate on an interdisciplinary engineering challenge, with the ultimate goal of demonstrating the feasibility of an affordable, intelligent, and compact hair removal device.
 
-### [CHOICE 6] Quantum technologies for astronomy (84)
+### 5. Flexible 3D-Printed Optical Sensor for Pulse and Blood Oxygen Monitoring (116)
+- Supervisor: Girish Dwivedi
+- Suitable for: [A&RE, BiomedE, EEE]
+
+**Prerequisites**
+
+Students should have basic circuit knowledge, some programming experience with Arduino, Python or MATLAB, and an interest in practical electronics and prototype testing. Familiarity with signal processing would be helpful, but previous experience with optical sensing or printed electronics is not required.
+
+**Description**
+
+Monitoring blood oxygen during sleep can help identify breathing problems associated with sleep disorders. This project will develop a flexible reflectance pulse oximetry sensor, using red and infrared light sources and a photodetector to measure light reflected from the skin. We are seeking one thesis student to combine these optical components with printed conductive tracks to create a thin, flexible sensing patch.  Using the NOVA and V-One electronics printers, the student will build and test the patch, record pulse signals and explore blood oxygen estimation. They will also investigate how bending and movement affect signal quality.
+
+### 6. Quantum technologies for astronomy (84)
 - Supervisor: David Gozzard
 - Suitable for: [A&RE, EEE, MechE, SoftE]
 
@@ -81,8 +81,7 @@ No prerequisites listed.
 
 Emerging quantum technologies have the potential to make telescopes with much greater resolution than any in existence, and uncover the secrets of black holes, stellar atmospheres, and exoplanets. These quantum imaging technologies are currently being demonstrated in the laboratory. Students working on this program will have the opportunity to contribute to a range of different projects depending on their interests and degree specialization. This research program supports projects suitable for students in mechanical, electrical and electronic, robotics, and software engineering. Examples of projects include: lab-based experimental demonstrations of quantum imaging, construction and testing of sources emulating stars in the lab, modeling and/or experimental investigation of the impact of atmospheric turbulence, programming and testing telescope alignment and control systems, modeling or developing image processing software, imaging satellites, and investigating applications of machine learning to image recovery. Students are encourage to contact Dr David Gozzard to discuss specific projects.
 
-
-### [CHOICE 7] FutureLab@UWA project: MRG filters for environmental sensing (65)
+### 7. FutureLab@UWA project: MRG filters for environmental sensing (65)
 - Supervisor: Charles Musca
 - Suitable for: [EEE]
 
